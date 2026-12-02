@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8f9cea31-ef6b-40f7-9a6e-85bad99c08c7" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000018886468" />
+      <entry key="MS500" value="1.0183256847855542" />
+      <entry key="S2" value="1.613755812903631" />
+      <entry key="S5" value="3.169620767363132" />
+      <entry key="S10" value="5.824869177017381" />
+      <entry key="S30" value="12.7884475529261" />
+      <entry key="S60" value="16.984135864305003" />
+      <entry key="M2" value="21.977482814044265" />
+      <entry key="M5" value="38.94643386183403" />
+      <entry key="M10" value="67.1730904806138" />
+      <entry key="M15" value="89.42489672674394" />
+      <entry key="M30" value="128.50488517182725" />
+      <entry key="H1" value="159.21648988004418" />
+      <entry key="H2" value="178.7966232562568" />
+      <entry key="H4" value="189.9002840635278" />
+      <entry key="D1" value="199.90997936675723" />
+      <entry key="W1" value="201.69956992957032" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.1135237731109811E-172" />
+      <entry key="S5" value="1.6568344691267143E-69" />
+      <entry key="S10" value="4.2804212897790023E-35" />
+      <entry key="S30" value="5.478888463722103E-12" />
+      <entry key="S60" value="3.880865801058261E-6" />
+      <entry key="M2" value="0.003481322303847835" />
+      <entry key="M5" value="0.2384843175058167" />
+      <entry key="M10" value="1.0908053674489426" />
+      <entry key="M15" value="1.8702944891135935" />
+      <entry key="M30" value="3.2917608317615343" />
+      <entry key="H1" value="4.4219981246173985" />
+      <entry key="H2" value="5.144064715465273" />
+      <entry key="H4" value="5.5536652300950395" />
+      <entry key="D1" value="5.922906720062811" />
+      <entry key="W1" value="5.988918346292845" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="7.715247199574192E-4" />
+      <entry key="MS500" value="0.2428484427712928" />
+      <entry key="S2" value="1.1623344926730677" />
+      <entry key="S5" value="2.8774209625911995" />
+      <entry key="S10" value="5.620424327304589" />
+      <entry key="S30" value="12.670733234720831" />
+      <entry key="S60" value="16.908234813508276" />
+      <entry key="M2" value="21.925993204594295" />
+      <entry key="M5" value="39.13230603065548" />
+      <entry key="M10" value="68.21373281897182" />
+      <entry key="M15" value="91.24992912741266" />
+      <entry key="M30" value="131.763965833464" />
+      <entry key="H1" value="163.61827477614867" />
+      <entry key="H2" value="183.9293567056049" />
+      <entry key="H4" value="195.4479376772197" />
+      <entry key="D1" value="205.83183227587975" />
+      <entry key="W1" value="207.68833640790731" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3KNOAkEm5uETuFL5m2icYmbAalI" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.Student.executor&quot;: &quot;Run&quot;,
+    &quot;Python.oop_example.executor&quot;: &quot;Run&quot;,
+    &quot;Python.person.executor&quot;: &quot;Run&quot;,
+    &quot;Python.private_modifiers.executor&quot;: &quot;Run&quot;,
+    &quot;Python.procedural_example.executor&quot;: &quot;Run&quot;,
+    &quot;Python.protected_modifiers.executor&quot;: &quot;Run&quot;,
+    &quot;Python.public_modifiers.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="Module8" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8f9cea31-ef6b-40f7-9a6e-85bad99c08c7" name="Changes" comment="" />
+      <created>1791394418094</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1791394418094</updated>
+      <workItem from="1791394419138" duration="4016000" />
+      <workItem from="1791399042318" duration="183000" />
+      <workItem from="1791544390750" duration="15000" />
+      <workItem from="1793372220116" duration="84000" />
+      <workItem from="1796233172993" duration="22000" />
+      <workItem from="1796233210515" duration="3000" />
+      <workItem from="1796233243065" duration="20000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Module8$procedural_example.coverage" NAME="procedural_example Coverage Results" MODIFIED="1791395150800" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Module8$public_modifiers.coverage" NAME="public_modifiers Coverage Results" MODIFIED="1791397073802" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/access_modifiers" />
+    <SUITE FILE_PATH="coverage/Module8$Student.coverage" NAME="Student Coverage Results" MODIFIED="1791396648579" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Module8$protected_modifiers.coverage" NAME="protected_modifiers Coverage Results" MODIFIED="1791397779236" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/access_modifiers" />
+    <SUITE FILE_PATH="coverage/Module8$oop_example.coverage" NAME="oop_example Coverage Results" MODIFIED="1791395659018" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Module8$private_modifiers.coverage" NAME="private_modifiers Coverage Results" MODIFIED="1791397368478" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/access_modifiers" />
+    <SUITE FILE_PATH="coverage/Module8$person.coverage" NAME="person Coverage Results" MODIFIED="1791396142543" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
